@@ -2,725 +2,521 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  opacity: 1;
+  font-family: Raleway;
+  line-height: 100%;
+  letter-spacing: 0%;
 }
 
-.footer {
-  width: 320px;
-  max-width: 100%;
-  height: 395px;
-  opacity: 1;
-  padding: 20px 25px 20px 15px;
+body {
+  padding: 100px 0 0 0;
+}
+footer {
+  width: 100%;
+  min-width: 320px;
+  min-height: 395px;
   background-color: #e1ede6;
-  margin: 100px auto 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrapper {
+  min-width: 290px;
+  min-height: 355px;
   display: grid;
-  grid-template-columns: 136px 40px 104px;
-  grid-template-rows: 55px 129px 123px 48px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 35px 20px 109px 20px 83px 40px 48px;
   grid-template-areas:
-    "box1 box1 box1 "
-    "box2 . box3"
-    "box4 . box5"
-    "box6 box6 box6 ";
+    "box1 box1 box1 box1"
+    ". . . . "
+    "box2 box2 box3 box3"
+    ". . . . "
+    "box4 box4 box5 box5"
+    ". . . ."
+    "box6 box6 box6 box6";
 }
 .box1 {
   width: 143px;
   height: 35px;
-  opacity: 1;
   grid-area: box1;
 }
 .box2 {
   width: 136px;
   height: 46px;
-  opacity: 1;
   grid-area: box2;
 }
 .box2__phone {
   width: 136px;
   height: 19px;
-  opacity: 1;
-  font-family: Raleway;
   font-weight: 500;
   font-size: 16px;
-  line-height: 100%;
-  letter-spacing: 0%;
   color: #2c2d35;
   margin-bottom: 8px;
 }
 .box2__adress {
   width: 94px;
   height: 19px;
-  opacity: 1;
-  font-family: Raleway;
   font-weight: 500;
   font-size: 16px;
-  line-height: 100%;
-  letter-spacing: 0%;
   color: #86928b;
 }
 .box3 {
   width: 104px;
   height: 109px;
-  opacity: 1;
   grid-area: box3;
+  justify-self: end;
 }
 .box3__reproduction {
   width: 104px;
   height: 19px;
-  opacity: 1;
-  font-family: Raleway;
   font-weight: 500;
   font-size: 16px;
-  line-height: 100%;
-  letter-spacing: 0%;
   color: #2c2d35;
   margin-bottom: 6px;
+}
+
+.countries {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  color: #86928b;
 }
 .box3__france {
   width: 69px;
   height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
   margin-bottom: 6px;
 }
 .box3__germany {
   width: 76px;
   height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
   margin-bottom: 6px;
 }
 .box3__england {
   width: 55px;
   height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
 }
 .box4 {
   width: 136px;
   height: 83px;
-  opacity: 1;
   grid-area: box4;
 }
 .box4__new-products {
   width: 84px;
   height: 23px;
-  opacity: 1;
-  font-family: Raleway;
   font-weight: 500;
   font-size: 20px;
-  line-height: 100%;
-  letter-spacing: 0%;
   color: #2c2d35;
   margin-bottom: 6px;
+}
+.years {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  color: #86928b;
 }
 .box4__2021 {
   width: 35px;
   height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
   margin-bottom: 6px;
 }
 .box4__2020 {
   width: 37px;
   height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
 }
 .box5 {
   width: 96px;
   height: 83px;
-  opacity: 1;
-  grid-area: box5;
-}
-.box5__about-us {
-  width: 54px;
-  height: 23px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 20px;
-  line-height: 100%;
-  letter-spacing: 0%;
-  color: #2c2d35;
-  margin-bottom: 6px;
-}
-.box5__painters {
-  width: 88px;
-  height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
-  margin-bottom: 6px;
-}
-.box5__managers {
-  width: 96px;
-  height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
-}
-.box6 {
-  width: 176px;
-  height: 48px;
-  opacity: 1;
-  grid-area: box6;
-  margin-left: 57px;
-}
-.box6__socials {
-  width: 132px;
-  height: 24px;
-  opacity: 1;
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-  margin-left: 22px;
-  margin-bottom: 6px;
-}
-.box6__facebook {
-  width: 24px;
-  height: 24px;
-  opacity: 1;
-}
-.box6__insta {
-  width: 24px;
-  height: 24px;
-  opacity: 1;
-}
-.box6__youtube {
-  width: 24px;
-  height: 24px;
-  opacity: 1;
-}
-.box6__copyright {
-  width: 176px;
-  height: 14px;
-  opacity: 1;
-  display: flex;
-}
-.box6__inkhouse {
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 12px;
-  line-height: 120%;
-  letter-spacing: 0%;
-  color: #86928b;
-}
-.box6__reserved {
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 12px;
-  line-height: 120%;
-  letter-spacing: 0%;
-  color: #86928b;
-}
-
-@media (min-width: 768px) {
-.footer {
-  width: 576px;
-  max-width: 100%;
-  height: 319px;
-  opacity: 1;
-  padding: 23px 33px 23px 33px;
-  background-color: #e1ede6;
-  margin: 100px auto 0;
-  display: grid;
-  grid-template-columns: 230px 1fr 1fr;
-  grid-template-rows: 50px 30px 113px 32px 48px;
-  grid-template-areas:
-    "box1 . box2 "
-    ". . ."
-    "box3 box4 box5"
-    ". . . "
-    "box6 box6 box6 "
-}
-.box1 {
-  width: 143px;
-  height: 35px;
-  opacity: 1;
-  grid-area: box1;
-}
-.box2 {
-  width: 170px;
-  height: 50px;
-  opacity: 1;
-  grid-area: box2;
-  margin-right: 0;
-}
-.box2__phone {
-  width: 170px;
-  height: 23px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 20px;
-  line-height: 100%;
-  letter-spacing: 0%;
-  color: #2c2d35;
-  margin-bottom: 8px;
-}
-.box2__adress {
-  width: 94px;
-  height: 19px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 100%;
-  letter-spacing: 0%;
-  color: #86928b;
-}
-.box3 {
-  width: 130px;
-  height: 139px;
-  opacity: 1;
-  grid-area: box3;
-
-
-}
-.box3__reproduction {
-  width: 130px;
-  height: 23px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 20px;
-  line-height: 100%;
-  letter-spacing: 0%;
-  color: #2c2d35;
-  margin-bottom: 6px;
-}
-.box3__france {
-  width: 69px;
-  height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
-  margin-bottom: 6px;
-}
-.box3__germany {
-  width: 69px;
-  height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
-  margin-bottom: 6px;
-}
-.box3__england {
-  width: 55px;
-  height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
-}
-.box4 {
-  width: 84px;
-  height: 83px;
-  opacity: 1;
-  grid-area: box4;
-   
-}
-.box4__new-products {
-  width: 84px;
-  height: 23px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 20px;
-  line-height: 100%;
-  letter-spacing: 0%;
-  color: #2c2d35;
-  margin-bottom: 6px;
-}
-.box4__2021 {
-  width: 35px;
-  height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
-  margin-bottom: 6px;
-}
-.box4__2020 {
-  width: 37px;
-  height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
-}
-.box5 {
-  width: 96px;
-  height: 83px;
-  opacity: 1;
   grid-area: box5;
   justify-self: end;
-
-
 }
 .box5__about-us {
   width: 54px;
   height: 23px;
-  opacity: 1;
-  font-family: Raleway;
   font-weight: 500;
   font-size: 20px;
-  line-height: 100%;
-  letter-spacing: 0%;
   color: #2c2d35;
   margin-bottom: 6px;
+}
+.peoples {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  color: #86928b;
 }
 .box5__painters {
   width: 88px;
   height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
   margin-bottom: 6px;
 }
 .box5__managers {
   width: 96px;
   height: 24px;
-  opacity: 1;
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #86928b;
 }
 .box6 {
   width: 176px;
   height: 48px;
-  opacity: 1;
   grid-area: box6;
-  margin: auto;
+  justify-self: center;
+  display: flex;
+  flex-direction: column;
 }
+
 .box6__socials {
   width: 132px;
   height: 24px;
-  opacity: 1;
   display: flex;
-  justify-content: center;
   gap: 30px;
-  margin-left: 22px;
-  margin-bottom: 10px;
+  align-self: center;
+  margin-bottom: 6px;
 }
 .box6__facebook {
   width: 24px;
   height: 24px;
-  opacity: 1;
 }
 .box6__insta {
   width: 24px;
   height: 24px;
-  opacity: 1;
 }
 .box6__youtube {
   width: 24px;
   height: 24px;
-  opacity: 1;
 }
 .box6__copyright {
   width: 176px;
   height: 14px;
-  opacity: 1;
   display: flex;
-}
-.box6__inkhouse {
-  font-family: Raleway;
   font-weight: 500;
   font-size: 12px;
   line-height: 120%;
-  letter-spacing: 0%;
-  color: #86928b;
-}
-.box6__reserved {
-  font-family: Raleway;
-  font-weight: 500;
-  font-size: 12px;
-  line-height: 120%;
-  letter-spacing: 0%;
   color: #86928b;
 }
 
-}
-
-
-
-@media (min-width: 1024px) {
-  .footer {
-    width: 1440px;
-    height: 168px;
-    opacity: 1;
-    background: #e1ede6;
-    margin: auto;
-    margin-top: 100px;
-    padding: 23px 165px 23px 165px;
+@media (min-width: 510px) {
+  footer {
+    width: 100%;
+    min-width: 690px;
+    min-height: 319px;
+    background-color: #e1ede6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .wrapper {
+    min-width: 510px;
+    min-height: 273px;
+    justify-self: center;
     display: grid;
-    grid-template-columns: 170px 115px 128px 60px 84px 60px 108px 248px 132px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 50px 30px 113px 32px 48px;
     grid-template-areas:
-      "box1 . box3 . box4 . box5 . box6"
-      "box2 . box3 .  box4 .  box5 . box6";
+      "box1 . box2 "
+      ". . ."
+      "box3  box4  box5"
+      ". . ."
+      "box6  box6  box6 ";
   }
-  .box1 {
-    grid-area: box1;
-    width: 143px;
-    height: 35px;
-  }
+
   .box2 {
-    grid-area: box2;
     width: 170px;
-    height: 52px;
-    opacity: 1;
-    margin-right: 115px;
+    height: 50px;
+    grid-area: box2;
+    margin-right: 0;
   }
   .box2__phone {
     width: 170px;
     height: 23px;
-    opacity: 1;
-    font-family: Raleway;
     font-weight: 500;
     font-size: 20px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    color: #2c2d35;
+    margin-bottom: 8px;
+  }
+  .box2__adress {
+    width: 94px;
+    height: 19px;
+
+  }
+  .box3 {
+    width: 130px;
+    height: 139px;
+    grid-area: box3;
+    justify-self: start;
+  }
+  .box3__reproduction {
+    width: 130px;
+    height: 23px;
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 6px;
+  }
+  .box3__france {
+    width: 69px;
+    height: 24px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    margin-bottom: 6px;
+  }
+  .box3__germany {
+    width: 69px;
+    height: 24px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    margin-bottom: 6px;
+  }
+  .box3__england {
+    width: 55px;
+    height: 24px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+
+  }
+  .box4 {
+    width: 84px;
+    height: 83px;
+    grid-area: box4;
+    justify-self: center;
+  }
+  .box4__new-products {
+    width: 84px;
+    height: 23px;
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 6px;
+  }
+  .box4__2021 {
+    width: 35px;
+    height: 24px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    margin-bottom: 6px;
+  }
+  .box4__2020 {
+    width: 37px;
+    height: 24px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+  }
+  .box5 {
+    width: 96px;
+    height: 83px;
+    grid-area: box5;
+    justify-self: end;
+  }
+  .box5__about-us {
+    width: 54px;
+    height: 23px;
+    margin-bottom: 6px;
+  }
+  .box5__painters {
+    width: 88px;
+    height: 24px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    margin-bottom: 6px;
+  }
+  .box5__managers {
+    width: 96px;
+    height: 24px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+
+  }
+  .box6 {
+    width: 176px;
+    height: 48px;
+    opacity: 1;
+    grid-area: box6;
+    margin: auto;
+  }
+  .box6__socials {
+    width: 132px;
+    height: 24px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 10px;
+  }
+  .box6__facebook {
+    width: 24px;
+    height: 24px;
+  }
+  .box6__insta {
+    width: 24px;
+    height: 24px;
+  }
+  .box6__youtube {
+    width: 24px;
+    height: 24px;
+  }
+  .box6__copyright {
+    width: 176px;
+    height: 14px;
+    display: flex;
+
+  }
+}
+
+@media (min-width: 1024px) {
+  footer {
+    width: 100%;
+    min-width: 1024px;
+    min-height: 168px;
+    background: #e1ede6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .wrapper {
+    min-width: 1024px;
+    min-height: 122px;
+    display: grid;
+    grid-template-columns: 170px 1fr 128px 60px 84px 60px 108px 1fr 132px;
+    grid-template-rows: 35px 35px 52px;
+    grid-template-areas:
+      "box1 . box3 .  box4 . box5 .  box6"
+      "box1 . box3 .  box4 . box5 .  box6"
+      "box2 . box3 .  box4 .  box5 .  . ";
+  }
+
+  .box2 {
+    grid-area: box2;
+    width: 170px;
+    height: 52px;
+  }
+  .box2__phone {
+    width: 170px;
+    height: 23px;
+    font-weight: 500;
+    font-size: 20px;
     margin-bottom: 8px;
   }
   .box2__adress {
     width: 104px;
     height: 21px;
-    opacity: 1;
-    font-family: Raleway;
     font-weight: 500;
     font-size: 18px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    color: #86928b;
   }
 
   .box3 {
     grid-area: box3;
     width: 128px;
     height: 122px;
-    opacity: 1;
   }
+
   .box3__reproduction {
     width: 130px;
     height: 23px;
-    opacity: 1;
-    font-family: Raleway;
     font-weight: 500;
     font-size: 20px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    color: #2c2d35;
     margin-bottom: 6px;
+  }
+  .countries {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
   }
   .box3__france {
     width: 78px;
     height: 27px;
-    opacity: 1;
-    font-family: Raleway;
-    font-weight: 500;
-    font-size: 18px;
-    line-height: 150%;
-    letter-spacing: 0%;
-    color: #86928b;
   }
   .box3__germany {
     width: 85px;
     height: 27px;
-    font-family: Raleway;
-    font-weight: 500;
-    font-size: 18px;
-    line-height: 150%;
-    letter-spacing: 0%;
-    color: #86928b;
-    opacity: 1;
     margin-bottom: 6px;
   }
   .box3__england {
     width: 61px;
     height: 27px;
-    opacity: 1;
-    font-family: Raleway;
-    font-weight: 500;
-    font-size: 18px;
-    line-height: 150%;
-    letter-spacing: 0%;
-    color: #86928b;
   }
   .box4 {
     grid-area: box4;
     width: 84px;
     height: 89px;
-    opacity: 1;
   }
+
   .box4__new-products {
     width: 84px;
     height: 23px;
-    opacity: 1;
-    font-family: Raleway;
     font-weight: 500;
     font-size: 20px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    color: #2c2d35;
     margin-bottom: 6px;
   }
-  .box4__2021 {
-    width: 39px;
-    height: 27px;
-    opacity: 1;
-    font-family: Raleway;
+  .years {
     font-weight: 500;
     font-size: 18px;
     line-height: 150%;
-    letter-spacing: 0%;
-    color: #86928b;
+
+  }
+
+  .box4__2021 {
+    width: 39px;
+    height: 27px;
     margin-bottom: 6px;
   }
   .box4__2020 {
     width: 42px;
     height: 27px;
-    font-family: Raleway;
-    font-weight: 500;
-    font-size: 18px;
-    line-height: 150%;
-    letter-spacing: 0%;
-    color: #86928b;
-    opacity: 1;
   }
+
   .box5 {
     grid-area: box5;
     width: 108px;
     height: 89px;
-    opacity: 1;
   }
   .box5__about-us {
     width: 54px;
     height: 23px;
-    opacity: 1;
-    font-family: Raleway;
-    font-weight: 500;
-    font-size: 20px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    color: #2c2d35;
     margin-bottom: 6px;
+  }
+  .peoples {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    color: #86928b;
   }
   .box5__painters {
     width: 99px;
     height: 27px;
-    opacity: 1;
-    font-family: Raleway;
-    font-weight: 500;
-    font-size: 18px;
-    line-height: 150%;
-    letter-spacing: 0%;
-    color: #86928b;
     margin-bottom: 6px;
   }
   .box5__managers {
     width: 108px;
     height: 27px;
-    opacity: 1;
-    font-family: Raleway;
-    font-weight: 500;
-    font-size: 18px;
-    line-height: 150%;
-    letter-spacing: 0%;
-    color: #86928b;
   }
   .box6 {
     grid-area: box6;
-    width: 132px;
+    max-width: 132px;
     height: 68px;
-    opacity: 1;
-
+    justify-self: end;
   }
   .box6__socials {
     width: 132px;
     height: 24px;
     display: flex;
     justify-content: space-between;
-    opacity: 1;
-    margin-bottom: 10px;
-    margin-left: 0;
   }
   .box6__facebook {
     width: 24px;
     height: 24px;
-    opacity: 1;
   }
   .box6__insta {
     width: 24px;
     height: 24px;
-    opacity: 1;
   }
   .box6__youtube {
     width: 24px;
     height: 24px;
-    opacity: 1;
   }
   .box6__copyright {
     width: 133px;
     height: 34px;
-    opacity: 1;
     display: flex;
     flex-direction: column;
   }
@@ -728,24 +524,10 @@
   .box6__inkhouse {
     width: 133px;
     height: 14px;
-    opacity: 1;
-    font-family: Raleway;
-    font-weight: 500;
-    font-size: 11px;
-    line-height: 120%;
-    letter-spacing: 0%;
-    color: #86928b;
-    margin-bottom: 5px;
   }
+
   .box6__reserved {
     width: 133px;
     height: 14px;
-    opacity: 1;
-    font-family: Raleway;
-    font-weight: 500;
-    font-size: 12px;
-    color: #86928b;
-    line-height: 120%;
-    letter-spacing: 0%;
   }
 }
